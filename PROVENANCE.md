@@ -1,10 +1,9 @@
-# Provenance
+# Source attribution
 
-This portfolio edition was imported from [`rahilsh/cab`](https://github.com/rahilsh/cab)
-on 29 September 2026. The upstream Git history was intentionally replaced by a
-single import commit to provide a clean baseline for further development.
+This repository includes code from
+[`rahilsh/cab`](https://github.com/rahilsh/cab).
 
-The imported code remains available under its original Apache License 2.0 and
+The included code remains available under its original Apache License 2.0 and
 retains all upstream copyright and licence notices. Modifications made in this
 portfolio edition are Copyright (c) 2026 Joseph Ukeje and are released under
 the same Apache License 2.0.
